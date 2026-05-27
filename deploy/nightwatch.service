@@ -1,0 +1,17 @@
+[Unit]
+Description=NightWatch Behavioral IDS
+After=network.target
+
+[Service]
+Type=simple
+User=nightwatch
+Group=nightwatch
+WorkingDirectory=/opt/nightwatch
+ExecStart=/usr/bin/python3 /opt/nightwatch/nightwatch.py --config /etc/nightwatch/config.yaml
+Restart=always
+
+# Capabilities for packet capture
+AmbientCapabilities=CAP_NET_RAW
+
+[Install]
+WantedBy=multi-user.target

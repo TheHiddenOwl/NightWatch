@@ -1,0 +1,7 @@
+scapy
+pandas
+scikit-learn
+sqlalchemy
+pyyaml
+httpx
+joblib

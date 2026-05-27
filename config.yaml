@@ -1,0 +1,42 @@
+nightwatch:
+  mode: mock                  # mock | live
+  log_level: INFO             # DEBUG | INFO | WARNING
+  learning_mode: true         # collect without alerting
+  learning_days: 7            # warmup period before alerting
+  log_file: "nightwatch.log"
+
+collectors:
+  packet:
+    enabled: true
+    interface: eth0           # ignored in mock mode
+    sample_pcap: sample_data/traffic.pcap
+  audit:
+    enabled: true
+    log_path: /var/log/audit/audit.log
+    sample_log: sample_data/audit.log
+  dns:
+    enabled: true
+    log_path: /var/log/dnsmasq.log
+    sample_log: sample_data/dnsmasq.log
+  mock:
+    replay_mode: fast       # real-time | fast
+    replay_speed: 1.0       # multiplier, ignored in fast mode
+    loop: false             # replay file in loop for long runs
+
+analysis:
+  anomaly_threshold: 0.75     # IsolationForest contamination score
+  beacon_interval_tolerance: 30   # seconds
+  dns_entropy_threshold: 3.5      # Shannon entropy cutoff
+
+alerting:
+  slack:      { enabled: true,  webhook_url: "" }
+  pagerduty:  { enabled: false, routing_key: "" }
+  email:
+    enabled: false
+    smtp_host: ""
+    smtp_port: 587
+    from: ""
+    to: []
+
+store:
+  db_path: nightwatch.db

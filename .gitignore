@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+nightwatch.db
+nightwatch.log
+sample_data/
+*.pcap
+*.log

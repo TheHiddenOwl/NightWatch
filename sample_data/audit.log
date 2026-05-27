@@ -1,0 +1,200 @@
+type=SYSCALL msg=audit(1779305218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779305218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779308818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779308818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779312418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779312418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779316018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779316018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779319618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779319618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779323218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779323218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779326818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779326818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779330418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779330418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779334018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779334018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779337618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779337618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779341218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779341218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779344818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779344818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779348418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779348418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779352018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779352018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779355618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779355618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779359218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779359218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779362818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779362818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779366418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779366418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779370018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779370018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779373618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779373618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779377218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779377218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779380818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779380818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779384418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779384418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779388018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779388018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779391618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779391618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779395218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779395218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779398818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779398818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779402418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779402418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779406018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779406018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779409618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779409618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779413218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779413218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779416818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779416818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779420418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779420418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779424018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779424018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779427618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779427618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779431218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779431218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779434818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779434818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779438418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779438418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779442018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779442018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779445618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779445618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779449218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779449218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779452818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779452818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779456418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779456418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779460018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779460018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779463618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779463618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779467218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779467218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779470818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779470818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779474418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779474418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779478018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779478018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779481618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779481618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779485218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779485218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779488818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779488818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779492418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779492418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779496018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779496018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779499618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779499618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779503218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779503218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779506818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779506818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779510418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779510418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779514018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779514018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779517618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779517618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779521218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779521218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779524818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779524818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779528418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779528418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779532018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779532018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779535618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779535618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779539218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779539218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779542818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779542818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779546418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779546418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779550018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779550018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779553618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779553618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779557218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779557218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779560818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779560818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779564418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779564418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779568018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779568018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779571618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779571618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779575218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779575218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779578818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779578818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779582418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779582418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779586018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779586018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779589618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779589618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779593218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779593218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779596818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779596818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779600418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779600418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779604018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779604018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779607618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779607618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779611218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779611218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779614818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779614818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779618418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779618418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779622018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779622018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779625618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779625618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779629218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779629218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779632818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779632818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779636418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779636418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779640018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779640018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779643618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779643618.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779647218.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779647218.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779650818.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779650818.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779654418.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779654418.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779658018.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779658018.191236:123): saddr=020001bb010203040000000000000000
+type=SYSCALL msg=audit(1779661618.191236:123): arch=c000003e syscall=42 success=yes exit=0 a0=3 a1=7f9a8c000b20 a2=10 a3=7f9a8c000b20 items=0 ppid=1234 pid=5678 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=(none) ses=1 comm="curl" exe="/usr/bin/curl" key=(null)
+type=SOCKADDR msg=audit(1779661618.191236:123): saddr=020001bb010203040000000000000000
