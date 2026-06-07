@@ -12,9 +12,10 @@ from nightwatch.collectors.dns import DNSCollector
 from nightwatch.analysis.baseline import BaselineEngine
 from nightwatch.analysis.anomaly import AnomalyDetector
 from nightwatch.analysis.correlator import EventCorrelator
+from nightwatch.analysis.beacon import BeaconDetector
 from nightwatch.alerting.manager import AlertManager
 
-async def event_processor(queue, db_manager, anomaly_detector, correlator):
+async def event_processor(queue, db_manager, anomaly_detector, correlator, beacon_detector):
     logger = logging.getLogger("EventProcessor")
     while True:
         event_data = await queue.get()
@@ -41,6 +42,7 @@ async def event_processor(queue, db_manager, anomaly_detector, correlator):
 
             # Run analysis
             anomaly_detector.score_event(event_data, event.id, correlation_id)
+            beacon_detector.check_beaconing(event_data, event.id, correlation_id)
             correlator.correlate(event_data, event.id)
 
         except Exception as e:
@@ -65,6 +67,7 @@ async def main_loop(config, db_manager, args):
     baseline_engine = BaselineEngine(db_manager)
     anomaly_detector = AnomalyDetector(db_manager, baseline_engine, config)
     correlator = EventCorrelator(db_manager, config)
+    beacon_detector = BeaconDetector(db_manager, config)
 
     # Initialize alert manager
     alert_manager = AlertManager(db_manager, config)
@@ -83,7 +86,7 @@ async def main_loop(config, db_manager, args):
         collectors.append(DNSCollector(config, event_queue))
 
     # Start event processor
-    processor_task = asyncio.create_task(event_processor(event_queue, db_manager, anomaly_detector, correlator))
+    processor_task = asyncio.create_task(event_processor(event_queue, db_manager, anomaly_detector, correlator, beacon_detector))
 
     # Start alert manager
     alert_task = asyncio.create_task(alert_manager.run())

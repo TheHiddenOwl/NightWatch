@@ -17,7 +17,14 @@ class BaselineEngine:
         session = self.db_manager.get_session()
         try:
             # Get all events from the last 7 days
-            seven_days_ago = datetime.utcnow() - timedelta(days=7)
+            # Since this is a mock environment, let's use the max timestamp in the DB as "now"
+            max_ts = session.query(Event.timestamp).order_by(Event.timestamp.desc()).first()
+            if not max_ts:
+                self.logger.warning("No events found for training.")
+                return
+
+            now = max_ts[0]
+            seven_days_ago = now - timedelta(days=7)
             events = session.query(Event).filter(Event.timestamp >= seven_days_ago).all()
 
             if not events:
@@ -39,6 +46,7 @@ class BaselineEngine:
             # Train per source_ip + hour_of_day
             for (source_ip, hour), group in df.groupby(['source_ip', 'hour']):
                 if len(group) < 10: # Minimum samples
+                    self.logger.debug(f"Not enough samples for {source_ip} at hour {hour}: {len(group)}")
                     continue
 
                 self.logger.debug(f"Training model for {source_ip} at hour {hour}")

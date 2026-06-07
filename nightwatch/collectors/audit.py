@@ -51,11 +51,13 @@ class AuditCollector(BaseCollector):
         if "type=SYSCALL" in line:
             comm_match = re.search(r'comm="([^"]+)"', line)
             exe_match = re.search(r'exe="([^"]+)"', line)
-            pid_match = re.search(r'pid=(\d+)', line)
+            # Use \b to match exact word "pid="
+            pid_match = re.search(r'\bpid=(\d+)', line)
 
             event = {
                 "timestamp": timestamp,
                 "source": "audit",
+                "source_ip": "127.0.0.1", # Local audit logs are from the host itself
                 "process_name": comm_match.group(1) if comm_match else None,
                 "process_id": int(pid_match.group(1)) if pid_match else None,
                 "raw": line.strip()

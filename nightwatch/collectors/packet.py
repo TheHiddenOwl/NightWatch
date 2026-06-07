@@ -55,8 +55,9 @@ class PacketCollector(BaseCollector):
         if not pkt.haslayer(IP):
             return
 
+        ts = float(pkt.time)
         event = {
-            "timestamp": datetime.datetime.fromtimestamp(float(pkt.time)),
+            "timestamp": datetime.datetime.fromtimestamp(ts, tz=datetime.timezone.utc).replace(tzinfo=None),
             "source": "packet",
             "source_ip": pkt[IP].src,
             "dest_ip": pkt[IP].dst,
