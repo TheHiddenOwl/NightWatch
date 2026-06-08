@@ -32,11 +32,13 @@ class AnomalyDetector:
         # We'll normalize or just use the raw score
         score = model.decision_function(features)[0]
 
-        # In sklearn, anomalies have negative scores.
-        # A simple "anomaly score" where higher is more anomalous:
-        anomaly_score = -score
+        # In sklearn, decision_function returns values where more negative is more anomalous.
+        # Values are roughly in range [-0.5, 0.5].
+        # We'll map it to [0, 1] where 1 is most anomalous.
+        # Typical threshold for anomaly is decision_function < 0.
+        anomaly_score = 0.5 - score
 
-        if anomaly_score > self.threshold:
+        if score < 0 or anomaly_score > self.threshold:
             self._create_alert(event_data, event_id, anomaly_score, correlation_id)
 
         return anomaly_score
